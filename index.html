@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f8f4">
-  <meta name="description" content="Privacy Policy for Buddy Widget: Little Friend. Learn how BuddyWidget handles account, pet, shared-home, notification and advertising data.">
+  <meta name="description" content="Privacy Policy for Buddy Widget: Little Friend. Learn what BuddyWidget collects, why, who it is shared with, how long it is kept and the choices you have.">
   <title>Privacy Policy | Buddy Widget</title>
   <style>
     :root {
@@ -18,6 +18,7 @@
       --soft: #edf3ed;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       background: var(--bg);
@@ -42,8 +43,8 @@
       border-radius: 20px; padding: clamp(22px, 5vw, 44px);
       box-shadow: 0 12px 36px rgba(30, 50, 35, .045);
     }
-    h2 { font-size: 1.22rem; line-height: 1.35; margin: 34px 0 10px; letter-spacing: -.015em; }
-    h2:first-child { margin-top: 0; }
+    h2 { font-size: 1.22rem; line-height: 1.35; margin: 38px 0 10px; letter-spacing: -.015em; scroll-margin-top: 16px; }
+    h3 { font-size: 1.02rem; margin: 20px 0 6px; }
     p { margin: 10px 0; }
     ul { padding-left: 1.25rem; margin: 10px 0 16px; }
     li { margin: 6px 0; }
@@ -52,10 +53,24 @@
       background: var(--soft); border-radius: 14px; padding: 16px 18px;
       margin: 20px 0;
     }
+    .notice ul { margin-bottom: 4px; }
+    nav.toc {
+      border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px;
+      margin: 24px 0 8px;
+    }
+    nav.toc strong { display: block; margin-bottom: 6px; }
+    nav.toc ol { margin: 0; padding-left: 1.3rem; columns: 2; column-gap: 28px; }
+    nav.toc li { margin: 3px 0; break-inside: avoid; }
+    .table-wrap { overflow-x: auto; margin: 12px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: .94rem; min-width: 560px; }
+    th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+    th { background: var(--soft); font-weight: 700; }
+    tr:last-child td { border-bottom: 0; }
     footer { text-align: center; color: var(--muted); font-size: .88rem; padding: 22px 8px 0; }
     @media (max-width: 600px) {
       .page { margin: 24px auto; }
       main { border-radius: 16px; }
+      nav.toc ol { columns: 1; }
     }
   </style>
 </head>
@@ -64,160 +79,282 @@
     <header>
       <div class="brand"><span class="brand-mark" aria-hidden="true">🐾</span> Buddy Widget</div>
       <h1>Privacy Policy</h1>
-      <div class="updated">Last updated: December 2, 2026</div>
+      <div class="updated">Last updated: December 10, 2026</div>
     </header>
 
     <main>
       <p>
         This Privacy Policy explains how Buddy Widget: Little Friend (“BuddyWidget,”
-        “we,” “us,” or “our”) handles information when you use the BuddyWidget mobile
-        application and its related features.
+        “we,” “us,” or “our”) collects, uses, shares and protects information when you
+        use the BuddyWidget mobile application, its home-screen and lock-screen widgets,
+        and related features (together, the “App”).
       </p>
       <p>
-        BuddyWidget lets you create an account, care for virtual pets, use interactive
-        widgets, and optionally share a home and pet-care experience with people you invite.
+        BuddyWidget lets you hatch and care for virtual pets, decorate homes, add friends,
+        share little moments (activities, moods and photos) with them, and optionally raise
+        pets together in a shared home with people you invite.
       </p>
 
       <div class="notice">
-        <strong>In short:</strong> We use account and game data to operate BuddyWidget,
-        synchronize shared experiences, provide requested features, and support the
-        app. Optional rewarded advertisements are provided by Google AdMob.
+        <strong>In short:</strong>
+        <ul>
+          <li>We use your information to run the App, save your progress and let you share with the people you choose.</li>
+          <li>What you share (activities, moods, photos) is visible only to your friends or the members of your shared home, not to the public.</li>
+          <li>We do not sell your personal information.</li>
+          <li>Ads are optional rewarded videos from Google AdMob; on iOS, tracking only happens if you allow it.</li>
+          <li>Purchases are handled by Apple or Google; we never see your card details.</li>
+          <li>You can delete your account and its data from inside the App at any time.</li>
+        </ul>
       </div>
 
-      <h2>1. Information We Handle</h2>
-      <p>Depending on the features you use, BuddyWidget may handle the following information:</p>
+      <nav class="toc" aria-label="Contents">
+        <strong>Contents</strong>
+        <ol>
+          <li><a href="#collect">Information we collect</a></li>
+          <li><a href="#use">How we use information</a></li>
+          <li><a href="#visible">What other people can see</a></li>
+          <li><a href="#providers">Service providers</a></li>
+          <li><a href="#ads">Advertising and tracking</a></li>
+          <li><a href="#purchases">Purchases and subscriptions</a></li>
+          <li><a href="#permissions">Device permissions</a></li>
+          <li><a href="#retention">Storage, security and retention</a></li>
+          <li><a href="#choices">Your choices and account deletion</a></li>
+          <li><a href="#rights">Your privacy rights</a></li>
+          <li><a href="#legal">Legal bases (EEA, UK, Türkiye)</a></li>
+          <li><a href="#children">Children's privacy</a></li>
+          <li><a href="#transfers">International transfers</a></li>
+          <li><a href="#changes">Changes to this policy</a></li>
+          <li><a href="#contact">Contact us</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="collect">1. Information We Collect</h2>
+      <p>Depending on the features you use, the App handles the following information.</p>
+
+      <h3>Information you give us</h3>
       <ul>
-        <li><strong>Account information:</strong> your email address and authentication-related information used to create and access your account.</li>
-        <li><strong>Pet and gameplay information:</strong> pet names, pet status, care actions, inventory, rewards, experience, progress, outfits, walks, and related game state.</li>
-        <li><strong>Shared-home information:</strong> invitations, membership, shared-home settings, and actions or game state needed to let invited members care for a shared pet and see updates.</li>
-        <li><strong>Widget information:</strong> the limited pet information needed to display your pet and widget status on your device.</li>
-        <li><strong>Notification information:</strong> notification preferences and technical tokens used to deliver care reminders or other notifications if you enable them.</li>
-        <li><strong>Advertising information:</strong> information that may be processed by Google AdMob when rewarded ads are requested or shown. Depending on your device settings and permissions, this may include advertising identifiers, device/app information, and ad interaction data.</li>
-        <li><strong>Technical and diagnostic information:</strong> information necessary to operate, protect, troubleshoot, and maintain the app, where provided by the app platform or the services we use.</li>
+        <li><strong>Account information:</strong> your email address, or the account details shared by Sign in with Apple or Google Sign-In (such as your name and email address, or a private relay email if you choose Apple's “Hide My Email”), and the sign-in method you used.</li>
+        <li><strong>Profile:</strong> the display name you choose and the avatar you pick from the App's set.</li>
+        <li><strong>Pets and homes:</strong> pet names, home names and the choices you make in the game.</li>
+        <li><strong>Things you share with friends:</strong> activities you post (for example “cooking” or a custom activity) and their notes, reactions, moods and mood notes in the mood calendar (“How was today?”), messages such as “miss you” hearts, and photos you take or pick and send to friends, with their captions.</li>
+        <li><strong>Friends and invitations:</strong> friend codes and invite codes you use, friend requests, and the people you are friends with or share a home with.</li>
+        <li><strong>Support messages:</strong> anything you send us when you contact us.</li>
+      </ul>
+
+      <h3>Information created as you use the App</h3>
+      <ul>
+        <li><strong>Gameplay information:</strong> pet status, care actions, levels and experience, eggs, inventory, furniture, outfits, walks, daily rewards, streaks, gold balance and related game state.</li>
+        <li><strong>Purchase records:</strong> which in-app product or subscription you bought, when, and its status (for example active or expired), received from Apple, Google and RevenueCat. We do not receive your payment card details.</li>
+        <li><strong>Widget and lock-screen information:</strong> the limited pet, friend and activity information needed to show your widgets and Live Activities, stored on your device.</li>
+        <li><strong>Notification information:</strong> your notification settings, a push token for your device, and your App language so notifications reach you in that language.</li>
+        <li><strong>Device and technical information:</strong> device type, operating system, App version, language and time zone, and technical logs needed to keep the App working and secure.</li>
+        <li><strong>Advertising information:</strong> information processed by Google AdMob when a rewarded ad is requested or shown (see <a href="#ads">section 5</a>).</li>
       </ul>
       <p>
-        Please do not include sensitive personal information in pet names, shared-home
-        names, or other user-generated content.
+        We do not collect your precise location, contacts, or microphone recordings.
+        Please do not put sensitive personal information (for example health details) in
+        names, notes, captions or other content you write in the App.
       </p>
 
-      <h2>2. How We Use Information</h2>
-      <p>We use information for purposes such as:</p>
+      <h2 id="use">2. How We Use Information</h2>
       <ul>
-        <li>Creating and authenticating your account.</li>
-        <li>Saving your pet, gameplay progress, rewards, and preferences.</li>
-        <li>Providing widgets and synchronizing supported features across your devices.</li>
-        <li>Enabling invitations and shared-home features with people you choose.</li>
-        <li>Sending care reminders or other notifications when you grant permission.</li>
-        <li>Providing optional rewarded advertisements and managing ad availability.</li>
-        <li>Maintaining app security, preventing abuse, fixing errors, and improving reliability.</li>
-        <li>Responding to support requests and meeting applicable legal obligations.</li>
+        <li>Creating your account, signing you in and keeping your account secure.</li>
+        <li>Saving your pets, homes, progress, rewards, purchases and preferences, and syncing them across your devices.</li>
+        <li>Showing what you share to the friends and home members you choose, and showing you what they share.</li>
+        <li>Showing your widgets and Live Activities.</li>
+        <li>Sending notifications you have turned on, such as care reminders, the evening mood calendar reminder, friend requests and updates from your friends or shared home.</li>
+        <li>Delivering gold and Pro benefits after a verified purchase, and offering optional rewarded ads.</li>
+        <li>Operating the service: for example, the developer receives a short internal alert when a new account is created or someone signs in, containing only the display name and the sign-in method (Google, Apple or email), never the email address.</li>
+        <li>Preventing abuse and fraud, fixing errors and improving reliability.</li>
+        <li>Answering support requests and meeting legal obligations.</li>
       </ul>
+      <p>We do not sell your personal information, and we do not use the content you share (activities, moods, photos) for advertising.</p>
 
-      <h2>3. Shared Homes and Information Visible to Other Members</h2>
+      <h2 id="visible">3. What Other People Can See</h2>
+      <ul>
+        <li><strong>Friends</strong> can see your display name, avatar, your pets, and the activities, moods, mood notes and reactions you share. Photos are seen only by the friends you send them to.</li>
+        <li><strong>Members of a shared home</strong> can see the home, its pets and the care actions that change them, and your membership in that home.</li>
+        <li>Your email address is never shown to other users.</li>
+        <li>There are no public profiles; people who are not your friends or home members cannot browse your information.</li>
+      </ul>
       <p>
-        If you join or create a shared home, information needed for the shared experience
-        may be visible to other members of that home. This can include your membership,
-        shared pet information, and actions that update the shared pet.
-      </p>
-      <p>
-        Only invite people you know and want to share this experience with. Your own
-        separate home or pets remain separate where the app provides that distinction.
-        You can leave or manage shared experiences using the options available in the app.
+        Only add people you know. You can remove a friend or leave a shared home in the
+        App. Content you already shared may still be visible to others where it is part of
+        their account or a shared home, until it expires or is removed.
       </p>
 
-      <h2>4. Advertising and Tracking Choices</h2>
+      <h2 id="providers">4. Service Providers</h2>
       <p>
-        BuddyWidget may show optional rewarded video advertisements through Google AdMob.
-        These videos are offered when you choose an in-app reward or refill option. This
-        version of BuddyWidget does not use pop-up or interstitial advertisements.
+        We use the providers below to run the App. They process information on our behalf
+        or as needed to provide their service, under their own terms and privacy policies.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Provider</th><th>Purpose</th><th>Information involved</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase</a></td>
+              <td>Sign-in, database, file storage and backend functions</td>
+              <td>Account, profile, gameplay, shared content, photos, push tokens</td>
+            </tr>
+            <tr>
+              <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a> (Sign-In, AdMob, Firebase Cloud Messaging, Google Play)</td>
+              <td>Google sign-in, rewarded ads, Android notifications, app distribution and payments</td>
+              <td>Sign-in details, advertising and device information, push tokens, purchase records</td>
+            </tr>
+            <tr>
+              <td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple</a> (Sign in with Apple, Push Notifications, App Store)</td>
+              <td>Apple sign-in, iOS notifications, app distribution and payments</td>
+              <td>Sign-in details, push tokens, purchase records</td>
+            </tr>
+            <tr>
+              <td><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat</a></td>
+              <td>Managing and verifying in-app purchases and subscriptions</td>
+              <td>An anonymous app user ID, purchase records, device and App information</td>
+            </tr>
+            <tr>
+              <td><a href="https://expo.dev/privacy" target="_blank" rel="noopener noreferrer">Expo</a></td>
+              <td>Delivering push notifications and App updates</td>
+              <td>Push tokens, notification content, device and App information</td>
+            </tr>
+            <tr>
+              <td><a href="https://telegram.org/privacy" target="_blank" rel="noopener noreferrer">Telegram</a></td>
+              <td>Internal sign-up and sign-in alerts to the developer</td>
+              <td>Display name and sign-in method only</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        We may also disclose information if required by law, to protect the rights, safety
+        and security of our users or the App, or as part of a merger or transfer of the App,
+        in which case this policy will continue to apply to your information.
+      </p>
+
+      <h2 id="ads">5. Advertising and Tracking</h2>
+      <p>
+        BuddyWidget may offer optional rewarded video ads from Google AdMob, for example to
+        earn gold or to speed something up. An ad only plays when you choose to watch it.
+        The App does not show pop-up, interstitial or banner ads.
       </p>
       <p>
-        On iOS, the app may ask for permission through Apple's App Tracking Transparency
-        prompt. If you allow tracking, advertising partners may use information permitted
-        by your choice and applicable platform settings to provide personalized ads.
-        If you do not allow tracking, you may still see ads, but tracking-based
-        personalization will be restricted. You can manage your device's privacy choices
-        in iOS Settings.
+        On iOS, the App may ask for permission through Apple's App Tracking Transparency
+        prompt. If you allow tracking, Google may use your device's advertising identifier
+        to show personalized ads. If you do not allow it, you can still watch ads, but they
+        will not be personalized using tracking. You can change this at any time in
+        iOS Settings → Privacy &amp; Security → Tracking. On Android, you can reset or delete
+        your advertising ID in your device settings.
       </p>
       <p>
-        Advertising is provided by Google. For more information, see
+        Learn more in
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>
         and
-        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google uses information from apps and sites that use its services</a>.
+        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google uses information from apps that use its services</a>.
       </p>
 
-      <h2>5. Service Providers</h2>
+      <h2 id="purchases">6. Purchases and Subscriptions</h2>
       <p>
-        We use third-party providers to support BuddyWidget. These providers process
-        information as needed to provide their services, subject to their own terms and
-        privacy policies. They may include:
+        Gold packs and the Pro subscription are sold through the App Store or Google Play.
+        Apple or Google processes your payment; we only receive a record of the purchase,
+        which our server verifies before adding gold or Pro benefits to your account.
+      </p>
+      <p>
+        Subscriptions renew automatically until you cancel them. You can manage or cancel a
+        subscription in your App Store or Google Play account settings. Deleting the App or
+        your account does not cancel a subscription by itself.
+      </p>
+
+      <h2 id="permissions">7. Device Permissions</h2>
+      <ul>
+        <li><strong>Notifications:</strong> to send reminders and updates you turn on. You can turn them off in the App or in your device settings.</li>
+        <li><strong>Camera and photos:</strong> only when you choose to take or pick a photo to send to friends or to use on a widget. We only receive the photos you send.</li>
+        <li><strong>Tracking (iOS):</strong> see <a href="#ads">section 5</a>.</li>
+      </ul>
+      <p>The App works without these permissions; only the related features are unavailable.</p>
+
+      <h2 id="retention">8. Data Storage, Security and Retention</h2>
+      <p>
+        Your account, gameplay and shared content are stored with Supabase. Some information
+        is stored on your device so the App and its widgets work quickly and offline.
+        Information is sent over encrypted connections, and access to it is restricted so
+        that users can only read what is meant for them.
+      </p>
+      <p>
+        No method of storage or transmission is completely secure, and we cannot guarantee
+        absolute security, but we work to protect your information and to fix issues quickly.
+      </p>
+      <p>
+        We keep information for as long as your account exists and it is needed to provide the
+        App. Some shared content is temporary by design: for example, the activity feed shows
+        the last 24 hours. When you delete your account, we delete or anonymize your
+        information, except what we must keep for legal, security or fraud-prevention reasons
+        (such as purchase records required for tax purposes). Deleted information may remain
+        in backups for a limited period before it is overwritten.
+      </p>
+
+      <h2 id="choices">9. Your Choices and Account Deletion</h2>
+      <ul>
+        <li><strong>Edit your profile:</strong> change your display name and avatar in Settings.</li>
+        <li><strong>Notifications:</strong> turn each kind on or off in Settings, or in your device settings.</li>
+        <li><strong>Sharing:</strong> choose what you post and who you send photos to; remove friends or leave a shared home at any time.</li>
+        <li><strong>Ads:</strong> watching a rewarded ad is always optional.</li>
+        <li><strong>Delete your account:</strong> in the App, go to <strong>Settings → Account &amp; data → Delete my account</strong>. This permanently deletes your account and its data as described above. You can also ask us by email.</li>
+      </ul>
+
+      <h2 id="rights">10. Your Privacy Rights</h2>
+      <p>
+        Depending on where you live, you may have the right to access the personal information
+        we hold about you, to correct it, to delete it, to receive a copy of it, to object to or
+        restrict certain uses, and to withdraw consent at any time (without affecting uses made
+        before you withdrew it). You may also have the right to complain to your local data
+        protection authority.
+      </p>
+      <p>
+        To use these rights, contact us at the address below. We may need to verify that the
+        request comes from the account owner. We will not treat you differently for using your
+        rights. We do not sell or “share” personal information for cross-context behavioral
+        advertising as those terms are defined under California law, other than through
+        Google AdMob where you have allowed tracking.
+      </p>
+
+      <h2 id="legal">11. Legal Bases (EEA, UK and Türkiye)</h2>
+      <p>
+        Where the GDPR, UK GDPR or Türkiye's Personal Data Protection Law (KVKK No. 6698)
+        applies, we process personal information on these bases:
       </p>
       <ul>
-        <li><strong>Supabase:</strong> authentication, database, and backend services used to operate accounts, pet data, and shared features. See <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase's Privacy Policy</a>.</li>
-        <li><strong>Google AdMob:</strong> delivery and measurement of rewarded advertisements. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</li>
-        <li><strong>Apple and Google:</strong> app distribution, operating-system services, and platform features where applicable. Their handling of information is governed by their respective privacy policies.</li>
+        <li><strong>To provide the App you asked for</strong> (performance of a contract): your account, pets, progress, friends, shared homes, widgets and purchases.</li>
+        <li><strong>With your consent:</strong> notifications, personalized advertising and tracking, camera and photo access. You can withdraw consent at any time.</li>
+        <li><strong>Our legitimate interests:</strong> keeping the App secure, preventing abuse, fixing errors and operational alerts, balanced against your rights.</li>
+        <li><strong>Legal obligations:</strong> for example keeping purchase records.</li>
       </ul>
+
+      <h2 id="children">12. Children's Privacy</h2>
       <p>
-        The providers used may change as the app evolves. We will update this policy if
-        our data practices materially change.
+        BuddyWidget is not directed to children under 13 (or the minimum age required in your
+        country), and we do not knowingly collect personal information from them. If you
+        believe a child has given us personal information, please contact us and we will
+        delete it.
       </p>
 
-      <h2>6. Data Storage, Security, and Retention</h2>
+      <h2 id="transfers">13. International Transfers</h2>
       <p>
-        Account and gameplay information is stored using the services that power
-        BuddyWidget. Some information is also stored locally on your device to support
-        app and widget functionality.
-      </p>
-      <p>
-        We use reasonable measures designed to protect information. No method of
-        electronic storage or transmission is completely secure, and we cannot guarantee
-        absolute security.
-      </p>
-      <p>
-        We retain information for as long as needed to provide the app, maintain your
-        account and shared features, resolve disputes, enforce our agreements, and meet
-        legal obligations. Information may remain in backups for a limited period after
-        deletion, where applicable.
+        Our service providers may process or store information in countries other than the one
+        where you live, including the United States and the European Union. Where required,
+        these transfers are protected by appropriate safeguards such as the European
+        Commission's Standard Contractual Clauses.
       </p>
 
-      <h2>7. Your Choices and Account Deletion</h2>
-      <ul>
-        <li>You can manage notification permissions through your device settings.</li>
-        <li>You can manage iOS tracking permission through your device's Privacy &amp; Security settings.</li>
-        <li>You can choose whether to watch a rewarded advertisement; watching one is optional.</li>
-        <li>You can request deletion of your account from within the app: <strong>Settings → Account &amp; Data → Delete My Account</strong>.</li>
-      </ul>
+      <h2 id="changes">14. Changes to This Policy</h2>
       <p>
-        When you delete your account, we delete or disassociate account-related information
-        as part of the deletion process, subject to information we must retain for legal,
-        security, or legitimate operational reasons. Information already shared with
-        other members may remain visible to them if it is part of their account or shared
-        experience, where applicable.
+        We may update this Privacy Policy as BuddyWidget, our service providers or the law
+        change. We will publish the new version on this page and update the “Last updated”
+        date. If a change is significant, we may also let you know in the App.
       </p>
 
-      <h2>8. Children's Privacy</h2>
-      <p>
-        BuddyWidget is not intended to collect personal information from children in
-        violation of applicable privacy laws. If you believe a child has provided personal
-        information in a way that is not permitted by applicable law, please contact us
-        so that we can review the request.
-      </p>
-
-      <h2>9. International Data Transfers</h2>
-      <p>
-        Our service providers may process or store information in countries other than
-        the country where you live. Where required, appropriate safeguards are used for
-        international transfers of personal information.
-      </p>
-
-      <h2>10. Changes to This Policy</h2>
-      <p>
-        We may update this Privacy Policy from time to time to reflect changes to
-        BuddyWidget, our service providers, or applicable legal requirements. We will
-        publish the updated version on this page and revise the “Last updated” date.
-      </p>
-
-      <h2>11. Contact Us</h2>
+      <h2 id="contact">15. Contact Us</h2>
       <p>
         If you have questions or requests about this Privacy Policy or your information,
         contact us at:
